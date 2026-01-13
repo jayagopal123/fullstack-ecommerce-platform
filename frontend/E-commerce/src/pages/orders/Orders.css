@@ -1,0 +1,101 @@
+.orders-page {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 24px;
+}
+
+.orders-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.orders-loading,
+.orders-empty {
+  color: var(--text-muted);
+  padding: 40px 0;
+}
+
+/* ===============================
+   ORDER CARD
+================================ */
+
+.order-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.order-item {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.order-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.order-item h4 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.order-item p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+.status {
+  text-transform: capitalize;
+}
+
+.status.paid {
+  color: #22c55e;
+}
+
+.status.pending {
+  color: #f59e0b;
+}
+.pay-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+
+  background: var(--accent);
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.pay-btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
